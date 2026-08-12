@@ -164,6 +164,15 @@ export default function Projects() {
         >
           A few things I've built recently. Hover to preview.
         </motion.p>
+        <motion.p
+          className="section-note"
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: false }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+        >
+          Note: Some projects are currently under active development or require re-hosting due to expired hosting. Live demos may be temporarily unavailable.
+        </motion.p>
 
         <motion.div
           className="projects-grid"

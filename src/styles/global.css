@@ -189,7 +189,20 @@ section {
 .section-sub {
   color: var(--text-muted);
   max-width: 56ch;
+  margin-bottom: 16px;
+}
+
+.section-note {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-style: italic;
+  padding: 10px 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  max-width: 56ch;
   margin-bottom: 56px;
+  opacity: 0.85;
 }
 
 #experience .section-eyebrow {
