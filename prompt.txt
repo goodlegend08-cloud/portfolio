@@ -1,0 +1,15 @@
+Glitter Wrap
+A glittering starfield of particles warping outward or inward from center, with random sparkle flashes and motion streaks.
+
+KEY FEATURES
+
+— Adjustable particle count up to 1000 stars
+— Three-color palette randomly assigned across stars
+— Outward or inward warp direction toggle
+— Speed control drives the warp tunnel motion
+— Glitter control fires random sparkle flashes
+— Trails control fades prior frames into glowing motion streaks
+— Turbulence adds a sinusoidal wobble that grows near the viewer
+— Focal depth and star size shape the perspective projection
+— Density spreads out the star spawn radius
+— Additive blending on a transparent, DPR-aware responsive canvas

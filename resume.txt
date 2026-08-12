@@ -1,0 +1,90 @@
+John Matthew F. Garcia
+
+
+Las Piñas City, Metro Manila
+
+0950-838-9187 / 0993-439-0913
+
+johnmatthewgarcia0108@gmail.com
+
+PROFESSIONAL SUMMARY
+
+BS Information Systems student with practical experience building web applications, managing databases, and
+
+handling IT hardware and troubleshooting systems. Proven ability to convert manual business processes into
+
+efficient digital solutions, repair computer setups, and create clear technical documentation. Skilled at solving
+
+both software and hardware problems to deliver reliable IT results.
+
+TECHNICAL SKILLS
+
+•	Web & Backend Development: PHP, JavaScript, Python, HTML5, CSS3, Bootstrap
+
+•	Database Management: MySQL, SQL Server
+
+•	IT Support & Infrastructure: Hardware/Software Troubleshooting, OS Configuration, Network Maintenance
+
+•	Core Competencies: Systems Analysis & Design (SAD), Technical Documentation, System Testing.
+
+ACADEMIC PROJECTS
+
+Jammas Inc. Online Job Portal | Back End Developer / Document Lead
+
+•	Engineered a centralized, web-based recruitment platform utilizing PHP, MySQL, and Bootstrap to streamline hiring pipelines.
+
+•	Architected automated job-matching components by integrating the Gemini Generative API alongside real-time MySQL administrative tracking tools to eliminate manual CV screening.
+
+•	Authored comprehensive technical and system documentation, mapping out database schemas and user workflows.
+
+Baga Burger POS System | Back End Developer / Document Lead
+
+•	Designed and deployed a custom Point of Sale (POS) system featuring automated receipt generation and real-time transaction processing.
+
+•	Integrated a dynamic inventory module that automatically deducts stock levels per sale, effectively eliminating stock discrepancies
+
+•	Led the systems analysis phase to translate operational restaurant bottlenecks into precise software specifications. 
+WORK EXPERIENCE
+
+Intern / ICT Department Personnel
+
+Las Piñas CAA National High School | (Jan – Mar 2026)
+
+•	Diagnosed, repaired, and optimized desktop computers, laptops, and peripheral printing systems to maintain campus productivity.
+
+•	Configured operating systems and deployment applications while assisting with localized school network infrastructure maintenance.
+
+•	Provided rapid-response technical support for school faculty and high-priority campus operations.
+
+Statistical Researcher (Seasonal)
+
+Philippine Statistics Authority (PSA) | (2022 – 2025)
+
+•	Conducted extensive demographic and socioeconomic household interviews for national Labor Force and Census surveys.
+
+•	Validated,processed,andsecurelytransmitted high-volume fielddataunderstrictquality and compliance protocols.
+
+EDUCATION
+
+BS in Information Systems (Cum Laude)
+
+Dr. Filemon C. Aguilar Memorial College of Las Piñas | 2022 -2026
+
+General Academic Strand (With Honors)
+
+Las Piñas City National Senior High School | 2018 – 2020
+
+HONORS & CERTIFICATIONS
+
+•	Academic AchieverAwards – 2nd and 3rd Year 
+
+•	PSA Survey Training Certification – National Census
+
+•	PSA Survey Training Certifications – Labor Force Surveys
+
+CHARATER REFERENCES
+
+Marlon Joseph D. Manzano			John Kenneth A. Melendez		Justine A. Desingaño
+Master Teacher 1 				Former Team Supervisor		Former Statistical Researcher
+Las Piñas CAA National High School 	Philippine Statistics Authority		Philippine Statistics Authority
+09196915114					09911981307				09081754263
