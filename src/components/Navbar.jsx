@@ -94,7 +94,7 @@ export default function Navbar() {
       >
         <div className="container nav-inner">
           <a className="nav-logo" href="#home">
-            <img src="/logo.png" alt={site.name} className="nav-logo-img" />
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt={site.name} className="nav-logo-img" />
           </a>
           <ul
             className={`nav-links${open ? ' open' : ''}`}

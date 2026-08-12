@@ -2,14 +2,14 @@ import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 
 const DEFAULT_IMAGES = [
-  '/hero.jpg',
-  '/photo.jpg',
-  '/cum-laude.jpg',
-  '/graduation-picture.jpg',
-  '/graduation-photo-with-medal-flexing.jpg',
-  '/graduation-picture-barong.jpg',
-  '/ojt-photo.png',
-  '/ojt-photo2.png',
+  `${import.meta.env.BASE_URL}hero.jpg`,
+  `${import.meta.env.BASE_URL}photo.jpg`,
+  `${import.meta.env.BASE_URL}cum-laude.jpg`,
+  `${import.meta.env.BASE_URL}graduation-picture.jpg`,
+  `${import.meta.env.BASE_URL}graduation-photo-with-medal-flexing.jpg`,
+  `${import.meta.env.BASE_URL}graduation-picture-barong.jpg`,
+  `${import.meta.env.BASE_URL}ojt-photo.png`,
+  `${import.meta.env.BASE_URL}ojt-photo2.png`,
 ]
 
 const DEFAULTS = {

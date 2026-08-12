@@ -5,8 +5,8 @@ export const site = {
   email: 'johnmatthewgarcia0108@gmail.com',
   telegram: 'https://t.me/ITmatt08',
   location: 'Las Piñas City, Metro Manila',
-  heroImage: '/hero.jpg',
-  decorImage: '/cum-laude.jpg',
+  heroImage: `${import.meta.env.BASE_URL}hero.jpg`,
+  decorImage: `${import.meta.env.BASE_URL}cum-laude.jpg`,
   socials: [
     { label: 'GitHub', url: 'https://github.com/goodlegend08-cloud' },
     { label: 'LinkedIn', url: 'https://linkedin.com/in/johnmatthewgarcia' },
@@ -15,7 +15,7 @@ export const site = {
 
 export const about = {
   heading: 'About me',
-  image: '/photo.jpg',
+  image: `${import.meta.env.BASE_URL}photo.jpg`,
   paragraphs: [
     "I'm a BS Information Systems student and developer from Las Piñas City with hands-on experience building web applications, managing databases, and handling IT hardware and troubleshooting.",
     "I enjoy converting manual business processes into efficient digital solutions — from web platforms and POS systems to clear technical documentation and reliable system testing.",
@@ -115,7 +115,7 @@ export const experience = [
     type: 'Internship',
     isRecent: true,
     accent: ['#6c5ce7', '#00d2ff'],
-    images: ['/ojt-photo.png', '/ojt-photo2.png'],
+    images: [`${import.meta.env.BASE_URL}ojt-photo.png`, `${import.meta.env.BASE_URL}ojt-photo2.png`],
     tags: [
       'Hardware Troubleshooting',
       'OS Deployment',
@@ -135,7 +135,7 @@ export const education = [
     degree: 'BS in Information Systems (Cum Laude)',
     school: 'Dr. Filemon C. Aguilar Memorial College of Las Piñas',
     period: '2022 – 2026',
-    image: '/cum-laude.jpg',
+    image: `${import.meta.env.BASE_URL}cum-laude.jpg`,
     logo: 'https://scontent.fmnl17-5.fna.fbcdn.net/v/t39.30808-6/306156304_517950850137551_6492780064446482666_n.jpg?stp=dst-jpg_tt6&cstp=mx720x720&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEML3w7tzij9trYbzOELpR0Nef-x2gWwp015_7HaBbCnW702bCMO67ReuB1Y-gjAWOgjT6NMVZl3nX4HUnCd8fw&_nc_ohc=xJWfWRq9fvMQ7kNvwFL6wfB&_nc_oc=Adq9kdqhwGKOoD6X6phyhirlwWKhxYIX8UYuYLGZlF4rq7i-zhFg76Bg8gZ0jXurZrI&_nc_zt=23&_nc_ht=scontent.fmnl17-5.fna&_nc_gid=_hfGGVLWgj5koAqjLhI7jQ&_nc_ss=7b2a8&oh=00_AQGXQdQQS_RaI3ss602fy8PPdRuVN6IFFRXJELtDl9jZuw&oe=6A80BD6E',
   },
   {
