@@ -142,6 +142,7 @@ export const education = [
     degree: 'General Academic Strand (With Honors)',
     school: 'Las Piñas City National Senior High School - CAA Campus',
     period: '2018 – 2020',
+    image: `${import.meta.env.BASE_URL}lpcnshscaacampus-logo.jpg`,
     logo: 'https://scontent.fmnl17-8.fna.fbcdn.net/v/t39.30808-6/299332902_483095433827227_8022401664693160897_n.jpg?stp=dst-jpg_tt6&cstp=mx486x479&ctp=s486x479&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFQBvLZZYohtotYSnA9iMH-Wbs_vu0eXqhZuz--7R5eqCYKoWN3fO4msaq8updYe6e2o56yCqB-XX9habOdhPJm&_nc_ohc=r-iuzYSWgPYQ7kNvwFAiHCe&_nc_oc=AdoEJGF7OT525eo29ne49MD-U_Gkj7lxd6PWDzgSJPujqXIX2Vi7tepmvpZXHskLP7k&_nc_zt=23&_nc_ht=scontent.fmnl17-8.fna&_nc_gid=TAEUobMmt64nrOHsHlH7BA&_nc_ss=7b2a8&oh=00_AQHFoB86ygY3LpNeVo9XXn8505OISrLeKGvhpbQXa11kyw&oe=6A80D582',
   },
 ]
