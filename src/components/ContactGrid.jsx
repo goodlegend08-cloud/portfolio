@@ -68,7 +68,7 @@ const CARDS = [
   },
   {
     id: 'linkedin',
-    href: 'https://linkedin.com/in/johnmatthewgarcia',
+    href: 'https://www.linkedin.com/in/john-matthew-garcia-05bbbb411',
     label: 'LinkedIn',
     color: '#0A66C2',
     icon: (

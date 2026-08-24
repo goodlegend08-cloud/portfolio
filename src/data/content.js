@@ -9,7 +9,7 @@ export const site = {
   decorImage: `${import.meta.env.BASE_URL}cum-laude.jpg`,
   socials: [
     { label: 'GitHub', url: 'https://github.com/goodlegend08-cloud' },
-    { label: 'LinkedIn', url: 'https://linkedin.com/in/johnmatthewgarcia' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/john-matthew-garcia-05bbbb411' },
   ],
 }
 
