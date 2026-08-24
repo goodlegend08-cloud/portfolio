@@ -110,7 +110,7 @@ export const experience = [
   {
     role: 'Intern / ICT Department Personnel',
     org: 'Las Piñas CAA National High School',
-    logo: 'https://scontent.fmnl17-7.fna.fbcdn.net/v/t39.30808-6/371076087_736094558530943_6687985468605489731_n.jpg?stp=dst-jpg_tt6&cstp=mx900x899&ctp=s900x899&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFSK5LgN2SsYJCWafRFsxj9BFiOhlY9J60EWI6GVj0nrarXMAKn6IRPxO9FeVbmpC7xVvnJR9TkDd-84_rHnC2n&_nc_ohc=sG0nMltFqUIQ7kNvwHebnTy&_nc_oc=AdphFwNmE0SzR_Hwj60ly7SPhRCEzM1PVIo_d6JhT3FsQ-anpnDK3DHtmCt5XtU7oUQ&_nc_zt=23&_nc_ht=scontent.fmnl17-7.fna&_nc_gid=qS4Yp4plnaYiqq71L3MGPQ&_nc_ss=7b2a8&oh=00_AQHpBjqazUjciFrU2z3MIDjtr01GiMPGCWY-1BKXqwUjzA&oe=6A80ED97',
+    logo: `${import.meta.env.BASE_URL}lpcaanhs-logo.jpg`,
     period: 'Jan – Mar 2026',
     type: 'Internship',
     isRecent: true,
@@ -136,14 +136,14 @@ export const education = [
     school: 'Dr. Filemon C. Aguilar Memorial College of Las Piñas',
     period: '2022 – 2026',
     image: `${import.meta.env.BASE_URL}cum-laude.jpg`,
-    logo: 'https://scontent.fmnl17-5.fna.fbcdn.net/v/t39.30808-6/306156304_517950850137551_6492780064446482666_n.jpg?stp=dst-jpg_tt6&cstp=mx720x720&ctp=s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEML3w7tzij9trYbzOELpR0Nef-x2gWwp015_7HaBbCnW702bCMO67ReuB1Y-gjAWOgjT6NMVZl3nX4HUnCd8fw&_nc_ohc=xJWfWRq9fvMQ7kNvwFL6wfB&_nc_oc=Adq9kdqhwGKOoD6X6phyhirlwWKhxYIX8UYuYLGZlF4rq7i-zhFg76Bg8gZ0jXurZrI&_nc_zt=23&_nc_ht=scontent.fmnl17-5.fna&_nc_gid=_hfGGVLWgj5koAqjLhI7jQ&_nc_ss=7b2a8&oh=00_AQGXQdQQS_RaI3ss602fy8PPdRuVN6IFFRXJELtDl9jZuw&oe=6A80BD6E',
+    logo: `${import.meta.env.BASE_URL}dfcamclp.jpg`,
   },
   {
     degree: 'General Academic Strand (With Honors)',
     school: 'Las Piñas City National Senior High School - CAA Campus',
     period: '2018 – 2020',
     image: `${import.meta.env.BASE_URL}lpcnshscaacampus-logo.jpg`,
-    logo: 'https://scontent.fmnl17-8.fna.fbcdn.net/v/t39.30808-6/299332902_483095433827227_8022401664693160897_n.jpg?stp=dst-jpg_tt6&cstp=mx486x479&ctp=s486x479&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFQBvLZZYohtotYSnA9iMH-Wbs_vu0eXqhZuz--7R5eqCYKoWN3fO4msaq8updYe6e2o56yCqB-XX9habOdhPJm&_nc_ohc=r-iuzYSWgPYQ7kNvwFAiHCe&_nc_oc=AdoEJGF7OT525eo29ne49MD-U_Gkj7lxd6PWDzgSJPujqXIX2Vi7tepmvpZXHskLP7k&_nc_zt=23&_nc_ht=scontent.fmnl17-8.fna&_nc_gid=TAEUobMmt64nrOHsHlH7BA&_nc_ss=7b2a8&oh=00_AQHFoB86ygY3LpNeVo9XXn8505OISrLeKGvhpbQXa11kyw&oe=6A80D582',
+    logo: `${import.meta.env.BASE_URL}lpcnshscaacampus-logo.jpg`,
   },
 ]
 
