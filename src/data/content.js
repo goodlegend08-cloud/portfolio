@@ -50,6 +50,17 @@ export const stats = [
 
 export const projects = [
   {
+    title: 'DepEd DLP/WLP Generator',
+    description:
+      'A lesson-planning tool for teachers that auto-generates Daily Lesson Plans (DLP) and Weekly Learning Plans (WLP) as ready-to-print DOCX files built from official DepEd templates.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    image: '',
+    accent: ['#ef4444', '#7f1d1d'],
+    link: 'https://github.com/goodlegend08-cloud/DepEd-DLP-WLP-Generator',
+    demo: 'https://dep-ed-dlp-wlp-generator.vercel.app/dashboard',
+    docs: '',
+  },
+  {
     title: 'Jammas Inc. Online Job Portal',
     description:
       'A centralized web-based recruitment platform that streamlines hiring pipelines with automated job-matching and real-time admin tracking.',
