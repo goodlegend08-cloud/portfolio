@@ -54,7 +54,7 @@ export const projects = [
     description:
       'A centralized web-based recruitment platform that streamlines hiring pipelines with automated job-matching and real-time admin tracking.',
     tech: ['PHP', 'MySQL', 'Bootstrap', 'Gemini API'],
-    image: 'https://scontent.fmnl17-4.fna.fbcdn.net/v/t39.30808-6/361227142_708906451248570_7192647150577307063_n.jpg?stp=dst-jpg_tt6&cstp=mx752x752&ctp=s752x752&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGgGgCcR3hGRu3fV4UWyTOeIUmwjHPnf8UhSbCMc-d_xfZQ4KV5qnz27ddk43fnjWDLZpafKLKojc44Zu8HHLTK&_nc_ohc=MD8Kkiy2JwUQ7kNvwELCwDJ&_nc_oc=AdpeyCpTYDiC1fOWzKr1EB_xyc2Xbe1NjNpZcLFgPi33mAzJWD4z3AIBp-woZzSjPQU&_nc_zt=23&_nc_ht=scontent.fmnl17-4.fna&_nc_gid=0LviYIXRRQm-jYNGYi-01Q&_nc_ss=7b2a8&oh=00_AQFdwOWnl1-kxhpY6d3Bzb3fWKQTi1DtB7REMATUQKbt5g&oe=6A7FAB5A',
+    image: `${import.meta.env.BASE_URL}jammas-logo.jpg`,
     accent: ['#7b5cff', '#2a1a6e'],
     link: 'https://github.com/johnmatthewgarcia/jammas-job-portal',
     demo: '',
@@ -65,7 +65,7 @@ export const projects = [
     description:
       'A custom Point of Sale system with automated receipt generation, real-time transactions, and a dynamic inventory module that deducts stock per sale. This version ships a redesigned UI/UX built on the same core engine.',
     tech: ['React', 'Vite', 'Supabase'],
-    image: 'https://scontent.fmnl17-6.fna.fbcdn.net/v/t39.30808-6/320512596_549896976749371_3175897656769413782_n.jpg?stp=dst-jpg_tt6&cstp=mx1800x1800&ctp=s1800x1800&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeH2JhzDqfbBz1Pg2MCmuhph9ZwbGdgp2iz1nBsZ2CnaLCA_5SiC0MxsND9U0WJDHJM03QBLPrveiLEgguW7HB9b&_nc_ohc=RnFyFnBDWtcQ7kNvwGNWp9Z&_nc_oc=AdrPgs2IcCuwllN_a4oayRjwmpe0zxwuoMzfyFAlZzGw0u59t8tiX_IJPHQ26V8ewOc&_nc_zt=23&_nc_ht=scontent.fmnl17-6.fna&_nc_gid=UPe7g3WAu1N8OHBPDo-zJg&_nc_ss=7b2a8&oh=00_AQG0PBo4Qkif3AUmnel8SI2XK5v3FW7BLoy5srGbRu-pbA&oe=6A7F8427',
+    image: `${import.meta.env.BASE_URL}bagaburger-logo.jpg`,
     accent: ['#ff9f1c', '#7a2f0f'],
     link: 'https://github.com/goodlegend08-cloud/burger-shop-pos',
     demo: 'https://burger-shop-pos.vercel.app/',
@@ -76,7 +76,7 @@ export const projects = [
     description:
       'The first iteration of the Baga Burger Point of Sale — the same ordering and inventory engine with an earlier, simpler UI/UX that evolved into v2.',
     tech: ['PHP', 'Bootstrap', 'JavaScript', 'HTML', 'CSS'],
-    image: '',
+    image: `${import.meta.env.BASE_URL}bagaburger-logo.jpg`,
     accent: ['#ff6b35', '#7a2f0f'],
     link: '',
     demo: '',
@@ -87,7 +87,7 @@ export const projects = [
     description:
       'A classroom management platform for a sole teacher — like Google Classroom but with AI-powered automated student scoring and grading.',
     tech: ['PHP', 'MySQL', 'Bootstrap', 'Gemini API'],
-    image: '',
+    image: `${import.meta.env.BASE_URL}serg-logo.png`,
     accent: ['#00b4d8', '#023e8a'],
     link: '',
     demo: 'http://laspinascaa.page.gd/?i=1',
