@@ -53,7 +53,7 @@ export const projects = [
     title: 'DepEd DLP/WLP Generator',
     description:
       'A lesson-planning tool for teachers that auto-generates Daily Lesson Plans (DLP) and Weekly Learning Plans (WLP) as ready-to-print DOCX files built from official DepEd templates.',
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
     image: `${import.meta.env.BASE_URL}deped-dlp-logo.jpg`,
     accent: ['#ef4444', '#7f1d1d'],
     link: 'https://github.com/goodlegend08-cloud/DepEd-DLP-WLP-Generator',
